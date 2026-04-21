@@ -1,0 +1,7 @@
+{
+  "name": "FindIt Campus",
+  "description": "A cyberpunk-styled campus lost and found application with AI-powered search and assistance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
